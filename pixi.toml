@@ -5,6 +5,10 @@ description = "Reader, processor, and viewer of MINFLUX raw data."
 channels = ["conda-forge"]
 platforms = ["osx-64", "osx-arm64", "linux-64", "win-64"]
 
+[package]
+name = "pyminflux"
+version = "0.6.0"
+
 [dependencies]
 python = ">=3.10,<3.13"
 
