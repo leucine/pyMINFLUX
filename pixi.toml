@@ -1,0 +1,33 @@
+[project]
+name = "pyminflux"
+version = "0.6.0"
+description = "Reader, processor, and viewer of MINFLUX raw data."
+channels = ["conda-forge"]
+platforms = ["osx-64", "osx-arm64", "linux-64", "win-64"]
+
+[dependencies]
+python = ">=3.10,<3.13"
+
+[pypi-dependencies]
+pyminflux = { path = ".", editable = true }
+
+[feature.dev.pypi-dependencies]
+pytest = ">=8.0.0"
+ordered-set = ">=4.1.0"
+pytest-cov = ">=4.1.0"
+pre-commit = ">=3.6.0"
+pdoc3 = ">=0.10.0"
+nuitka = "<2.7.0"
+zstandard = ">=0.23.0"
+ruff = ">=0.4.10"
+
+[feature.dev.target.linux-64.pypi-dependencies]
+patchelf = ">=0.17.2.2"
+
+[environments]
+default = { }
+dev = { features = ["dev"] }
+
+[tasks]
+pyminflux = "python -m pyminflux.main"
+test = "pytest"
