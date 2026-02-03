@@ -85,5 +85,5 @@ ruff = "^0.4.10"
 pyminflux = "pyminflux.main:main"
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
