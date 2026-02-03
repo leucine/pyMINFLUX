@@ -89,7 +89,7 @@ requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
 
 [tool.pixi.package] 
-name = "PyMinflux"
+name = "pyminflux"
 version = "0.6.0"
 
 [tool.pixi.workspace]
