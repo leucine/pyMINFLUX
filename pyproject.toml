@@ -88,6 +88,10 @@ pyminflux = "pyminflux.main:main"
 requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
 
+[tool.pixi.package] 
+name = "PyMinflux"
+version = "0.6.0"
+
 [tool.pixi.workspace]
 channels = ["https://prefix.dev/conda-forge"]
 platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
