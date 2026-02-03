@@ -15,6 +15,11 @@ backend = { name = "pixi-build-python", version = "0.4.*" }
 [package.host-dependencies] 
 hatchling = "==1.26.3"
 
+[workspace] 
+channels = ["https://prefix.dev/conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
+preview = ["pixi-build"]
+
 [dependencies]
 python = ">=3.10,<3.13"
 
