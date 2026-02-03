@@ -89,14 +89,21 @@ requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
 
 [tool.pixi.workspace]
-channels = ["conda-forge"]
-platforms = ["osx-arm64"]
+channels = ["https://prefix.dev/conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
+preview = ["pixi-build"]
 
 [tool.pixi.pypi-dependencies]
 pyminflux = { path = ".", editable = true }
 
-[tool.pixi.tasks]
+[tool.pixi.package.build] 
+backend = { name = "pixi-build-python", version = "0.4.*" }
 
-[tool.pixi.build-system] 
-build-backend = "hatchling.build"
-requires = ["hatchling"]
+[tool.pixi.package.build] 
+backend = { name = "pixi-build-python", version = "0.4.*" }
+
+[tool.pixi.package.host-dependencies] 
+hatchling = "==1.26.3"
+
+[tool.pixi.package.run-dependencies] 
+rich = "13.9.*"
