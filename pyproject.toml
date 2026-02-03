@@ -84,6 +84,13 @@ ruff = "^0.4.10"
 [tool.poetry.scripts]
 pyminflux = "pyminflux.main:main"
 
+[project]
+name = "pyminflux"
+requires-python = ">= 3.11"
+scripts = { pyminflux = "pyminflux.main:main" }
+version = "0.6.0"
+
+
 [build-system]
 requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
