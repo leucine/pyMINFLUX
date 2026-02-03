@@ -112,6 +112,3 @@ backend = { name = "pixi-build-python", version = "0.4.*" }
 
 [tool.pixi.package.host-dependencies] 
 hatchling = "==1.26.3"
-
-[tool.pixi.package.run-dependencies] 
-rich = "13.9.*"
